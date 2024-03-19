@@ -8,3 +8,8 @@
 # ER Diagram
 
 ![ER_ecom](https://github.com/sonamLama22/ecommerce/assets/74273235/464ac54c-6de4-470d-9062-f2dceeb59dcf)
+
+# Sequence Diagram
+![ecom_seq](https://github.com/sonamLama22/ecommerce/assets/74273235/d869c1be-9d91-4fca-b92a-446e7a19620f)
+
+
