@@ -3,6 +3,7 @@ Welcome to the documentation for the eCommerce web application. This wiki provid
 * [Getting Started](Getting-started)
 * [Requirements](Requirements)
 * [Design](Design)
+* [API Documentation](API-Documentation)
 * [Backend Development](Backend-Development)
 * Frontend Development
 * Deployment
